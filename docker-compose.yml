@@ -1,0 +1,9 @@
+services:
+  cloud-backup-dashboard:
+    build: .
+    container_name: cloud-backup-dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
